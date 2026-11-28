@@ -2,7 +2,7 @@
 from unittest.mock import Mock
 
 from cliente import Cliente
-from regras_encomenda import ServicoEncomenda
+from tests.regras_encomenda import ServicoEncomenda
 
 
 def criar_servico_mock():

@@ -3,7 +3,7 @@
 # e fecha a conexão quando o sistema é encerrado.
 
 from conexao import conectar
-from janela import JanelaPGPersonalizados
+from interface.janela import JanelaPGPersonalizados
 def main():
     conexao = conectar()
 
