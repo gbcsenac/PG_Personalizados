@@ -1,4 +1,3 @@
-
 class ItemEncomenda:
 
     def __init__(

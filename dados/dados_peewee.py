@@ -1,4 +1,3 @@
-
 # dados_peewee.py
 # Acesso ao PostgreSQL utilizando Peewee.
 # Versão alternativa ao acesso com SQL manual.

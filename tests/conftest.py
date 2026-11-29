@@ -11,7 +11,6 @@ BANCO_DE_TESTE = {
     "password": "postgres",
 }
 
-
 @pytest.fixture
 def conexao():
     conexao = pg.connect(**BANCO_DE_TESTE)
